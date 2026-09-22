@@ -4,8 +4,6 @@
 
 I'm an engineering student passionate about **Machine Learning**, **AI**, and **full‑stack development**. I love building practical projects and learning new technologies. I'm adaptable, punctual, and a good listener — always improving my communication skills and public speaking.
 
-[Portfolio Website](https://sukhendu-chakraborty.vercel.app/)
-
 ---
 
 ## 🎯 Current Goals
