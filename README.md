@@ -16,11 +16,11 @@ I'm an engineering student passionate about **Machine Learning**, **AI**, and **
 
 ## 🧠 Skills & Tech Stack
 
-* **Languages:** Python, JavaScript, C++
-* **ML / AI:** Numpy, Pandas, Scikit‑Learn, TensorFlow (learning)
+* **Languages:** Python, JavaScript
+* **ML / AI:** Numpy, Pandas, Scikit‑Learn, Pytorch
 * **Web:** React, Node.js
 * **Databases:** MongoDB, SQL
-* **Tools:** Git, GitHub, VS Code, Postman
+* **Tools:** Git, GitHub, VS Code, Ollama, Antigravity
 
 ---
 
